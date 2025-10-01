@@ -1,0 +1,10 @@
+fireship video:
+
+- https://www.youtube.com/watch?v=gvkqT_Uoahw&pp=ygUVcmVhY3QgbmF0aXZlIGZpcmVzaGlw React Native in 100 Seconds
+- https://www.youtube.com/watch?v=X8ipUgXH6jw&pp=ygUVcmVhY3QgbmF0aXZlIGZpcmVzaGlw React Native vs Flutter - I built the same chat app with both
+- https://www.youtube.com/watch?v=vFW_TxKLyrE&pp=ygUVcmVhY3QgbmF0aXZlIGZpcmVzaGlw Expo in 100 Seconds
+- https://www.youtube.com/watch?v=-qjE8JkIVoQ&pp=ygUVcmVhY3QgbmF0aXZlIGZpcmVzaGlw0gcJCfYJAYcqIYzv TikTok just released its React Native killer LYNX
+
+https://www.youtube.com/watch?v=I_J7N0n5YPs Top React Native ESSENTIALS Tech Stack for 2025
+
+https://www.youtube.com/watch?v=E3Yjx0fFeaA React Native Isn't as Popular as You Think (Good video to understand why is rect using today and which other frameworks is used for what...)

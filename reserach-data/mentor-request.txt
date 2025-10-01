@@ -1,0 +1,1 @@
+Take a look at React Native, which libraries are used, maybe some good practices, check if the big libraries we usually use on the web work (tanstack/query, zustand, etc.). You can also look at other things if you think they would be useful and prepare some simple document to share knowledge with us. I don't know React Native and I'm interested in some things.
